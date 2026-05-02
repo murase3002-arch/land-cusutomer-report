@@ -1,0 +1,3 @@
+cd /Users/muraseshinichi/src/commit-report-tool
+git remote add github https://github.com/murase3002-arch/land-customer-report.git
+git push github main
